@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+nav a{
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+input{
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    background:green;
+    color:white;
+}
+
+li{
+    margin:8px;
+}
